@@ -1,7 +1,7 @@
 Gamification Plugin for Moodle for use with Exacomp and DAKORA
 ------------------------------------------
 
-This is an experimental plugin for Moodle. it adds gamification elements to the DAKORA app and requires an installed Exabis Competencies plugin 8https://github.com/gtn/exacomp).
+This is an experimental plugin for Moodle. it adds gamification elements to the DAKORA app and requires an installed Exabis Competencies plugin (https://github.com/gtn/exacomp).
 
 Setup
 1- install the plugin in moodle/local/gamification/
